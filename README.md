@@ -476,6 +476,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 > Art and literature services.
 
 - <img src="https://openlibrary.org/static/images/openlibrary-logo-tighter.svg" height="14"/> [MCP Open Library](https://github.com/8enSmith/mcp-open-library) - A Model Context Protocol (MCP) server for the Internet Archive's Open Library API that enables AI assistants to search for book and author information.
+- <img src="https://deckaura.com/cdn/shop/files/Paragraf_metniniz_1.png?crop=center&height=32&v=1764266945&width=32" height="14"/> [Deckaura Tarot](https://github.com/gokimedia/tarot-mcp-server) - Complete 78-card tarot meanings, upright and reversed interpretations, love and career readings, yes-or-no answers, random draws, and three-card spreads for MCP-compatible assistants.
 
 <br />
 
