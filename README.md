@@ -476,6 +476,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 > Art and literature services.
 
 - <img src="https://openlibrary.org/static/images/openlibrary-logo-tighter.svg" height="14"/> [MCP Open Library](https://github.com/8enSmith/mcp-open-library) - A Model Context Protocol (MCP) server for the Internet Archive's Open Library API that enables AI assistants to search for book and author information.
+- <img src="https://github.com/gokimedia.png?size=32" height="14"/> [Tarot MCP Server](https://github.com/gokimedia/tarot-mcp-server) - Query a structured 78-card tarot dataset, draw cards, and generate common spreads through MCP tools and resources.
 
 <br />
 
